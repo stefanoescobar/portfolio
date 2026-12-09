@@ -31,14 +31,14 @@ export default function Intro() {
       />
 
       <h1 id="intro-title">
-        Software engineer, father, and believer
+        Software engineer, from Paraguay and passionate about technology  
       </h1>
 
       <p className="home-bio">
-        Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi
-        Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi
-        Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi
-        Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi..
+        I wish i was brazilian 
+         I wish i was brazilian
+          I wish i was brazilian
+           I wish i was brazilian
       </p>
 
       <nav className="home-socials" aria-label="Social media">

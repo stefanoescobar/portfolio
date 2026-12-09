@@ -1,0 +1,459 @@
+/* [project]/src/app/Home.css [app-client] (css) */
+.home-page {
+  --home-surface: #fff;
+  --home-text: #27272a;
+  --home-body: #52525b;
+  --home-muted: #a1a1aa;
+  --home-border: #f0f0f2;
+  --home-accent: #14b8a6;
+  min-height: 100vh;
+  color: var(--home-text);
+  background: #fafafa;
+}
+
+.home-page .home-shell {
+  background: var(--home-surface);
+  width: 100%;
+  max-width: 1280px;
+  min-height: 100vh;
+  margin-inline: auto;
+}
+
+.home-page .home-content {
+  width: calc(100% - 48px);
+  max-width: 992px;
+  margin-inline: auto;
+}
+
+.home-page .home-content > header {
+  align-items: flex-start;
+  height: 88px;
+  padding-block: 18px;
+}
+
+.home-page .home-content > header > button {
+  justify-content: center;
+  align-items: center;
+  width: 48px;
+  height: 42px;
+  padding: 0;
+  display: inline-flex;
+}
+
+.home-page .home-content > header > button svg {
+  width: 22px;
+  height: 22px;
+}
+
+.home-page .home-intro {
+  padding-top: 4px;
+}
+
+.home-page .home-avatar {
+  -o-object-fit: cover;
+  object-fit: cover;
+  -o-object-position: center 25%;
+  object-position: center 25%;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  width: 64px;
+  height: 64px;
+  display: block;
+  box-shadow: 0 4px 10px #0000001a;
+}
+
+.home-page .home-intro h1 {
+  max-width: 720px;
+  color: var(--home-text);
+  letter-spacing: -.025em;
+  margin-top: 24px;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.16;
+}
+
+.home-page .home-bio {
+  max-width: 680px;
+  color: var(--home-body);
+  margin-top: 28px;
+  font-size: 16px;
+  line-height: 28px;
+}
+
+.home-page .home-socials {
+  align-items: center;
+  gap: 16px;
+  margin-top: 24px;
+  display: flex;
+}
+
+.home-page .home-socials a {
+  justify-content: center;
+  align-items: center;
+  width: 20px;
+  height: 24px;
+  transition: opacity .15s;
+  display: inline-flex;
+}
+
+.home-page .home-socials a:hover {
+  opacity: .65;
+}
+
+.home-page .home-grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 40px;
+  margin-top: 24px;
+  padding-bottom: 64px;
+  display: grid;
+}
+
+.home-page .home-articles, .home-page .home-sidebar {
+  min-width: 0;
+}
+
+.home-page .home-sidebar {
+  flex-direction: column;
+  gap: 24px;
+  display: flex;
+}
+
+.home-page .home-articles > article {
+  padding: 36px 0 12px;
+}
+
+.home-page .home-articles > article > p:first-child {
+  color: var(--home-muted);
+  border-left: 2px solid #e4e4e7;
+  margin: 0;
+  padding-left: 12px;
+  font-size: 14px;
+  line-height: 16px;
+}
+
+.home-page .home-articles h2 {
+  color: var(--home-text);
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 20px;
+}
+
+.home-page .home-articles h2 + p {
+  -webkit-line-clamp: 3;
+  color: var(--home-body);
+  -webkit-box-orient: vertical;
+  margin-top: 12px;
+  font-size: 14px;
+  line-height: 24px;
+  display: -webkit-box;
+  overflow: hidden;
+}
+
+.home-page .home-articles article > a {
+  color: var(--home-accent);
+  margin-top: 16px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  display: inline-block;
+}
+
+.home-page .home-articles article > a:hover {
+  text-decoration: underline;
+}
+
+.home-page .home-card {
+  border: 1px solid var(--home-border);
+  background: var(--home-surface);
+  border-radius: 16px;
+  min-width: 0;
+  padding: 24px;
+}
+
+.home-page .home-card-title {
+  color: var(--home-text);
+  align-items: center;
+  gap: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  display: flex;
+}
+
+.home-page .home-card-title > svg {
+  width: 24px;
+  height: 24px;
+  color: var(--home-muted);
+  flex-shrink: 0;
+}
+
+.home-page .home-card-description {
+  color: var(--home-body);
+  margin-top: 8px;
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.home-page .home-signup {
+  gap: 16px;
+  margin-top: 24px;
+  display: flex;
+}
+
+.home-page .home-signup input {
+  background: var(--home-surface);
+  width: 100%;
+  min-width: 0;
+  height: 40px;
+  color: var(--home-text);
+  font: inherit;
+  border: 1px solid #e4e4e7;
+  border-radius: 6px;
+  padding: 0 12px;
+  font-size: 14px;
+  box-shadow: 0 1px 2px #00000008;
+}
+
+.home-page .home-signup input::placeholder {
+  color: var(--home-muted);
+}
+
+.home-page .home-signup input:focus {
+  outline: 2px solid var(--home-accent);
+  outline-offset: 2px;
+}
+
+.home-page .home-signup button {
+  color: #fff;
+  background: #27272a;
+  border-radius: 6px;
+  flex-shrink: 0;
+  height: 40px;
+  padding-inline: 14px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.home-page .home-signup button:hover {
+  background: #3f3f46;
+}
+
+.home-page .home-brand {
+  background: #fff;
+  border: 1px solid #f0f0f2;
+  border-radius: 50%;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  display: flex;
+}
+
+.home-page .home-brand svg {
+  width: 28px;
+  height: 28px;
+}
+
+.home-page .home-work-list {
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 24px;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+
+.home-page .home-work-item {
+  align-items: center;
+  gap: 16px;
+  display: flex;
+}
+
+.home-page .home-work-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.home-page .home-work-details h3 {
+  color: var(--home-text);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.home-page .home-work-meta {
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 4px 8px;
+  margin-top: 4px;
+  font-size: 11px;
+  line-height: 16px;
+  display: flex;
+}
+
+.home-page .home-work-meta span:first-child {
+  color: #71717a;
+  text-transform: uppercase;
+}
+
+.home-page .home-work-meta span:last-child {
+  color: var(--home-muted);
+  white-space: nowrap;
+  margin-left: auto;
+}
+
+.home-page .home-skills-list {
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+
+.home-page .home-skill-item {
+  align-items: center;
+  gap: 16px;
+  display: flex;
+}
+
+.home-page .home-skill-item .home-brand {
+  width: 48px;
+  height: 48px;
+}
+
+.home-page .home-skill-item .home-brand svg {
+  width: 32px;
+  height: 32px;
+}
+
+.home-page .home-skill-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.home-page .home-skill-details h3 {
+  color: var(--home-text);
+  margin-bottom: 4px;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+.home-page .home-progress {
+  background: #e4e4e7;
+  border: 1px solid #d4d4d8;
+  height: 24px;
+  overflow: hidden;
+}
+
+.home-page .home-progress > span {
+  background: var(--home-accent);
+  height: 100%;
+  display: block;
+}
+
+.home-page footer {
+  border-color: var(--home-border);
+}
+
+.home-page footer > div {
+  width: calc(100% - 48px);
+  max-width: 992px;
+  margin-inline: auto;
+  padding: 40px 0 120px;
+}
+
+.home-page footer p {
+  color: var(--home-muted);
+}
+
+.home-page a:focus-visible, .home-page button:focus-visible {
+  outline: 2px solid var(--home-accent);
+  outline-offset: 4px;
+}
+
+@media (min-width: 1100px) {
+  .home-page .home-shell {
+    width: calc(100% - 160px);
+  }
+
+  .home-page .home-content, .home-page footer > div {
+    width: 77.5%;
+  }
+
+  .home-page .home-grid {
+    -moz-column-gap: 7.258%;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    align-items: start;
+    column-gap: 7.258%;
+  }
+
+  .home-page .home-content > header > button {
+    position: absolute;
+    top: 18px;
+    right: -48px;
+  }
+}
+
+@media (max-width: 639px) {
+  .home-page .home-content > header {
+    height: 80px;
+  }
+
+  .home-page .home-intro h1 {
+    font-size: 34px;
+    line-height: 1.18;
+  }
+
+  .home-page .home-bio {
+    font-size: 15px;
+    line-height: 26px;
+  }
+
+  .home-page .home-grid {
+    margin-top: 16px;
+    padding-bottom: 48px;
+  }
+
+  .home-page .home-card {
+    padding: 20px;
+  }
+
+  .home-page .home-signup {
+    gap: 10px;
+  }
+
+  .home-page footer > div {
+    padding-bottom: 48px;
+  }
+}
+
+.dark .home-page {
+  --home-surface: #18181b;
+  --home-text: #f4f4f5;
+  --home-body: #a1a1aa;
+  --home-muted: #71717a;
+  --home-border: #27272a;
+  background: #09090b;
+}
+
+.dark .home-page .home-signup input, .dark .home-page .home-progress, .dark .home-page .home-articles > article > p:first-child {
+  border-color: #3f3f46;
+}
+
+.dark .home-page .home-progress {
+  background: #3f3f46;
+}
+
+.dark .home-page .home-work-meta span:first-child {
+  color: #a1a1aa;
+}
+
+.dark .home-page .home-signup button {
+  background: #3f3f46;
+}
+
+/*# sourceMappingURL=src_app_Home_0ogot6mwte4rw.css.map*/
