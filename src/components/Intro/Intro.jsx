@@ -22,7 +22,7 @@ export default function Intro() {
   return (
     <section className="home-intro" aria-labelledby="intro-title">
       <Image
-        src="/about/portrait.png"
+        src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/portrait.png`}
         alt="Profile portrait"
         width={64}
         height={64}
@@ -51,7 +51,7 @@ export default function Intro() {
             rel="noreferrer"
           >
             <Image
-              src={`/about/${social.icon}-light.svg`}
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/${social.icon}-light.svg`}
               alt=""
               width={20}
               height={20}
@@ -59,7 +59,7 @@ export default function Intro() {
             />
 
             <Image
-              src={`/about/${social.icon}-dark.svg`}
+              src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/${social.icon}-dark.svg`}
               alt=""
               width={20}
               height={20}

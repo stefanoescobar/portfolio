@@ -20,20 +20,20 @@ const socialLinks = [
 
 const iconPaths = {
   x: {
-    light: "/about/x-light.svg",
-    dark: "/about/x-dark.svg",
+    light: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/x-light.svg`,
+    dark: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/x-dark.svg`,
   },
   github: {
-    light: "/about/github-light.svg",
-    dark: "/about/github-dark.svg",
+    light: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/github-light.svg`,
+    dark: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/github-dark.svg`,
   },
   linkedin: {
-    light: "/about/linkedin-light.svg",
-    dark: "/about/linkedin-dark.svg",
+    light: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/linkedin-light.svg`,
+    dark: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/linkedin-dark.svg`,
   },
   mail: {
-    light: "/about/mail-light.svg",
-    dark: "/about/mail-dark.svg",
+    light: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/mail-light.svg`,
+    dark: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/mail-dark.svg`,
   },
 };
 

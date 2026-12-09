@@ -32,7 +32,7 @@ export default function About() {
           <div className="grid grid-cols-1 gap-y-6 pt-6 xl:grid-cols-[464px_464px] xl:grid-rows-[452px_348px] xl:gap-x-16 xl:gap-y-6 xl:pt-0 dark:xl:grid-rows-[474px_326px] dark:xl:gap-x-6">
             <figure className="relative aspect-[392/452] w-full overflow-hidden xl:col-start-2 xl:row-start-1 xl:aspect-auto xl:h-[452px] xl:rounded-xl dark:xl:h-[474px] dark:xl:w-[462px]">
               <Image
-                src="/about/portrait.png"
+                src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/portrait.png`}
                 alt="Portrait of Jane"
                 width={1024}
                 height={999}
