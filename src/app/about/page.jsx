@@ -19,23 +19,21 @@ const biographyParagraphs = [
 
 export default function About() {
   return (
-    <div className="min-h-screen bg-[#FAFAFA] dark:bg-black">
-      <div className="mx-auto flex min-h-screen max-w-[1280px] flex-col bg-white dark:bg-[#17171A] xl:ring-1 xl:ring-inset xl:ring-[#F4F4F5] dark:xl:ring-transparent">
-        <div className="px-4 xl:px-24 xl:[&>header]:py-[18px]">
+    <div className="portfolio-page">
+      <div className="page-shell">
+        <div className="page-navigation">
           <Navbar active="About" />
         </div>
 
-        <main className="flex-1 px-4 pb-16 xl:px-36 xl:pb-16 xl:pt-6">
-          <div className="grid grid-cols-1 gap-y-10 pt-6 xl:grid-cols-[464px_464px] xl:gap-x-16 xl:pt-0">
+        <main className="page-main">
+          <div className="grid grid-cols-1 gap-10 pt-6 lg:grid-cols-2 lg:gap-16">
             <section
               aria-labelledby="about-heading"
               className="flex flex-col gap-6"
             >
-              <h1
-                id="about-heading"
-                className="text-[32px] font-bold leading-10 tracking-[-0.0032px] text-[#272729] dark:text-[#F4F4F5] xl:text-5xl xl:leading-[56px] xl:tracking-[-0.008px]"
-              >
-                I’m David Stefano Escobar. I enjoy learning and helping others succeed.
+              <h1 id="about-heading" className="page-title">
+                I’m David Stefano Escobar. I enjoy learning and helping others
+                succeed.
               </h1>
 
               {biographyParagraphs.map((paragraph, index) => (
@@ -55,7 +53,7 @@ export default function About() {
                 width={768}
                 height={768}
                 sizes="(min-width: 1280px) 464px, 100vw"
-                className="w-full max-w-[464px] rounded-xl object-cover"
+                className="about-portrait w-full max-w-[464px] rounded-3xl object-cover"
               />
               <AboutContactLinks />
             </div>

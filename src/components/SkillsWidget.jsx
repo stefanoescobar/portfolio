@@ -1,11 +1,4 @@
-const skills = [
-  "Java basics",
-  "English–Spanish interpretation",
-  "Mentoring and leadership",
-  "Customer service",
-  "Scheduling and coordination",
-  "Data collection and verification",
-];
+import { webDevelopmentSkills } from "./Uses/usesData";
 
 export default function SkillsWidget() {
   return (
@@ -20,19 +13,18 @@ export default function SkillsWidget() {
         >
           <path d="m13 2-9 12h7l-1 8 10-13h-7z" />
         </svg>
-
-        Skills
+        Web development skills
       </h2>
 
       <p className="home-card-description">
-        Skills developed through education and experience.
+        Skills I am developing through coursework and practice projects.
       </p>
 
       <ul className="home-skills-list">
-        {skills.map((skill) => (
-          <li key={skill} className="home-skill-item">
+        {webDevelopmentSkills.map((skill) => (
+          <li key={skill.id} className="home-skill-item">
             <div className="home-skill-details">
-              <h3>{skill}</h3>
+              <h3>{skill.name}</h3>
             </div>
           </li>
         ))}

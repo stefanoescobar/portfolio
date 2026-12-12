@@ -43,7 +43,7 @@ const highlights = [
 
 export default function Home() {
   return (
-    <div className="home-page">
+    <div className="portfolio-page home-page">
       <div className="home-shell">
         <div className="home-content">
           <Navbar active="Home" />
@@ -51,7 +51,10 @@ export default function Home() {
           <Intro />
 
           <main className="home-grid">
-            <section className="home-articles" aria-label="Experience and education">
+            <section
+              className="home-articles"
+              aria-label="Experience and education"
+            >
               {highlights.map((article) => (
                 <ArticleCard
                   key={article.title}
@@ -66,7 +69,10 @@ export default function Home() {
               <section className="home-card">
                 <h2 className="home-card-title">Get in touch</h2>
                 <p className="home-card-description">
-                  <a className="text-teal-600 hover:underline dark:text-teal-400" href="mailto:dse443@ensign.edu">
+                  <a
+                    className="text-teal-600 hover:underline dark:text-teal-400"
+                    href="mailto:dse443@ensign.edu"
+                  >
                     dse443@ensign.edu
                   </a>
                 </p>
