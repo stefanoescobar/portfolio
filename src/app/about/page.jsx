@@ -6,18 +6,15 @@ import AboutContactLinks from "@/components/About/AboutContactLinks";
 // Route metadata is required alongside the page in the Next.js app router.
 // eslint-disable-next-line react-refresh/only-export-components
 export const metadata = {
-  title: "Portfolio - About",
-  description: "The about page of my portfolio.",
+  title: "About David Stefano Escobar",
+  description: "Learn about David Stefano Escobar's background and experience.",
 };
 
-const biographyParagraph =
-  "Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi..";
-
 const biographyParagraphs = [
-  biographyParagraph,
-  biographyParagraph,
-  biographyParagraph,
-  biographyParagraph,
+  "I’m a software engineering student based in Orem, Utah, with a background in leadership, mentoring, and customer service. I value learning, taking initiative, and connecting with people from different backgrounds.",
+  "My education includes a Bachelor of Applied Science in Information Technology at Ensign College and Java basics. I scored 98 out of 120 on the TOEFL in July 2024.",
+  "At BYU Pathway Worldwide, I supported visitors, employees, and students and helped organize meetings and events. I have also worked in data collection and verification at Health Lift Pharmacy Services and in customer service at BMW Paraguay - Perfecta Automotores.",
+  "As a missionary in Paraguay and Puerto Rico, I mentored others, coordinated schedules, interpreted between English and Spanish, and volunteered in community service.",
 ];
 
 export default function About() {
@@ -29,34 +26,16 @@ export default function About() {
         </div>
 
         <main className="flex-1 px-4 pb-16 xl:px-36 xl:pb-16 xl:pt-6">
-          <div className="grid grid-cols-1 gap-y-6 pt-6 xl:grid-cols-[464px_464px] xl:grid-rows-[452px_348px] xl:gap-x-16 xl:gap-y-6 xl:pt-0 dark:xl:grid-rows-[474px_326px] dark:xl:gap-x-6">
-            <figure className="relative aspect-[392/452] w-full overflow-hidden xl:col-start-2 xl:row-start-1 xl:aspect-auto xl:h-[452px] xl:rounded-xl dark:xl:h-[474px] dark:xl:w-[462px]">
-              <Image
-                src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/portrait.png`}
-                alt="Portrait of Jane"
-                width={1024}
-                height={999}
-                sizes="(min-width: 1280px) 464px, 100vw"
-                className="absolute left-[-33.27%] top-[-0.04%] h-[125.35%] w-[148.16%] max-w-none xl:left-[-20.21%] xl:top-[-0.07%] xl:h-[123.14%] xl:w-[122.95%] dark:xl:left-[-24.03%] dark:xl:top-[-0.04%] dark:xl:h-[124.76%] dark:xl:w-[131.26%]"
-              />
-            </figure>
-
+          <div className="grid grid-cols-1 gap-y-10 pt-6 xl:grid-cols-[464px_464px] xl:gap-x-16 xl:pt-0">
             <section
               aria-labelledby="about-heading"
-              className="flex flex-col gap-6 xl:col-start-1 xl:row-span-2 xl:row-start-1"
+              className="flex flex-col gap-6"
             >
               <h1
                 id="about-heading"
                 className="text-[32px] font-bold leading-10 tracking-[-0.0032px] text-[#272729] dark:text-[#F4F4F5] xl:text-5xl xl:leading-[56px] xl:tracking-[-0.008px]"
               >
-                <span className="dark:hidden xl:dark:block">
-                  I’m Jane. I live in New York City, where I develop the future.
-                </span>
-
-                <span className="hidden dark:block xl:dark:hidden">
-                  <span className="block">Software engineer, father, and</span>
-                  <span className="block">believer</span>
-                </span>
+                I’m David Stefano Escobar. I enjoy learning and helping others succeed.
               </h1>
 
               {biographyParagraphs.map((paragraph, index) => (
@@ -69,7 +48,15 @@ export default function About() {
               ))}
             </section>
 
-            <div className="xl:col-start-2 xl:row-start-2">
+            <div className="flex flex-col gap-8">
+              <Image
+                src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/david-escobar.png`}
+                alt="David Stefano Escobar"
+                width={768}
+                height={768}
+                sizes="(min-width: 1280px) 464px, 100vw"
+                className="w-full max-w-[464px] rounded-xl object-cover"
+              />
               <AboutContactLinks />
             </div>
           </div>

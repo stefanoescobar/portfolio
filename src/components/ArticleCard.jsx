@@ -12,9 +12,6 @@ export default function ArticleCard({ date, title, text }) {
       <p className="mt-2 text-sm leading-6 text-zinc-600 dark:text-zinc-400">
         {text}
       </p>
-      <a href="#" className="mt-3 inline-block text-sm font-medium text-teal-500">
-        Read article ›
-      </a>
     </article>
   );
 }

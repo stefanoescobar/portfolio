@@ -1,10 +1,8 @@
-import BrandIcon from "./BrandIcon";
-
 const experiences = [
-  { company: "Slack", icon: "slack", period: "2016 - Present" },
-  { company: "Spotify", icon: "spotify", period: "2014 - 2015" },
-  { company: "Audible", icon: "audible", period: "2012 - 2013" },
-  { company: "Microsoft", icon: "microsoft", period: "2010 - 2011" },
+  { company: "BYU Pathway Worldwide", role: "Receptionist", period: "2025 – 2026" },
+  { company: "Health Lift Pharmacy Services", role: "Data Analyst", period: "2024" },
+  { company: "BMW Paraguay - Perfecta Automotores", role: "After Sales Host", period: "2024" },
+  { company: "Church of Jesus Christ of Latter-day Saints", role: "Missionary", period: "2022 – 2024" },
 ];
 
 export default function WorkWidget() {
@@ -27,22 +25,17 @@ export default function WorkWidget() {
       </h2>
 
       <p className="home-card-description">
-        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-        Ut et massa mi.
+        Experience in service, coordination, and leadership.
       </p>
 
       <ul className="home-work-list">
         {experiences.map((experience) => (
           <li key={experience.company} className="home-work-item">
-            <span className="home-brand">
-              <BrandIcon name={experience.icon} />
-            </span>
-
             <div className="home-work-details">
               <h3>{experience.company}</h3>
 
               <div className="home-work-meta">
-                <span>Software Engineer</span>
+                <span>{experience.role}</span>
                 <span>{experience.period}</span>
               </div>
             </div>

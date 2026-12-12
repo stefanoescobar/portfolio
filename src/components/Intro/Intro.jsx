@@ -4,17 +4,12 @@ const socialLinks = [
   {
     name: "LinkedIn",
     icon: "linkedin",
-    href: "https://www.linkedin.com/",
-  },
-  {
-    name: "X",
-    icon: "x",
-    href: "https://x.com/",
+    href: "https://www.linkedin.com/in/stefano-escobar-5a39b1309/",
   },
   {
     name: "GitHub",
     icon: "github",
-    href: "https://github.com/",
+    href: "https://github.com/stefanoescobar",
   },
 ];
 
@@ -22,8 +17,8 @@ export default function Intro() {
   return (
     <section className="home-intro" aria-labelledby="intro-title">
       <Image
-        src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/portrait.png`}
-        alt="Profile portrait"
+        src={`${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/david-escobar.png`}
+        alt="David Stefano Escobar"
         width={64}
         height={64}
         priority
@@ -31,14 +26,13 @@ export default function Intro() {
       />
 
       <h1 id="intro-title">
-        Software engineer, from Paraguay and passionate about technology  
+        David Stefano Escobar. Software engineering student.
       </h1>
 
       <p className="home-bio">
-        I wish i was brazilian 
-         I wish i was brazilian
-          I wish i was brazilian
-           I wish i was brazilian
+        I bring experience in leadership, mentoring, and customer service. I enjoy
+        learning, taking initiative, and helping people from diverse backgrounds
+        achieve shared goals.
       </p>
 
       <nav className="home-socials" aria-label="Social media">

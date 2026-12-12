@@ -1,10 +1,9 @@
 import Navbar from "@/components/Navbar";
-import UsesSections from "@/components/Uses/UsesSections";
+import Footer from "@/components/Footer";
 
-// eslint-disable-next-line react-refresh/only-export-components
 export const metadata = {
-  title: "Portfolio - Uses",
-  description: "Software, tools, and gear I use.",
+  title: "David Stefano Escobar - Uses",
+  description: "Technology and skills I am learning.",
 };
 
 export default function Uses() {
@@ -18,20 +17,15 @@ export default function Uses() {
         <main className="flex-1 px-4 pb-16 xl:px-36 xl:pt-6">
           <header className="mb-16 max-w-[680px] pt-6 xl:pt-0">
             <h1 className="text-[32px] font-bold leading-10 tracking-tight text-[#272729] dark:text-[#F4F4F5] sm:text-5xl sm:leading-[56px]">
-              <span className="block">Software I use, gadgets I love,</span>
-
-              <span className="block">and other things I recommend.</span>
+              Technology and skills
             </h1>
-
             <p className="mt-8 text-base leading-7 text-[#52525B] dark:text-[#A1A1AA]">
-              Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi Lorem ipsum dolor sit amet
-              consectetur adipiscing elit Ut et massa mi Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et
-              massa mi Lorem ipsum dolor sit amet consectetur adipiscing elit Ut et massa mi..
+              My information technology education includes the basics of Java.
             </p>
           </header>
-
-          <UsesSections />
         </main>
+
+        <Footer />
       </div>
     </div>
   );

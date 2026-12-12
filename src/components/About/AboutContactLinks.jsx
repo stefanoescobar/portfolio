@@ -2,27 +2,18 @@ import Image from "next/image";
 
 const socialLinks = [
   {
-    label: "Follow me on X",
-    href: "https://x.com/",
-    icon: "x",
-  },
-  {
     label: "Follow me on Github",
-    href: "https://github.com/",
+    href: "https://github.com/stefanoescobar",
     icon: "github",
   },
   {
     label: "Follow me on LinkedIn",
-    href: "https://www.linkedin.com/",
+    href: "https://www.linkedin.com/in/stefano-escobar-5a39b1309/",
     icon: "linkedin",
   },
 ];
 
 const iconPaths = {
-  x: {
-    light: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/x-light.svg`,
-    dark: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/x-dark.svg`,
-  },
   github: {
     light: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/github-light.svg`,
     dark: `${process.env.NEXT_PUBLIC_BASE_PATH || ""}/about/github-dark.svg`,
@@ -63,13 +54,16 @@ export default function AboutContactLinks() {
       </nav>
 
       <div className="border-t border-zinc-100 px-1 py-8 dark:border-zinc-700/40 md:mt-1 md:border-0 md:pb-1 md:py-0 md:dark:mt-6 md:dark:border-t md:dark:py-8">
-        <a href="mailto:jane@email.com" className={linkClassName}>
+        <a href="mailto:dse443@ensign.edu" className={linkClassName}>
           <span aria-hidden="true" className="relative h-6 w-6 shrink-0">
             <Image src={iconPaths.mail.light} alt="" width={24} height={24} className="block dark:hidden" />
             <Image src={iconPaths.mail.dark} alt="" width={24} height={24} className="hidden dark:block" />
           </span>
-          <span>jane@email.com</span>
+          <span>dse443@ensign.edu</span>
         </a>
+        <div>
+          <a href="tel:+18014033478" className={linkClassName}>(801) 403-3478</a>
+        </div>
       </div>
     </div>
   );
